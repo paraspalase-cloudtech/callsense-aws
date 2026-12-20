@@ -6,6 +6,12 @@ AI-powered contact center analytics on AWS. CallSense turns a customer support c
 
 ▶ [Watch the 2-minute demo video](docs/callsense-demo.mp4) (narrated with an AI-generated voice)
 
+
+
+https://github.com/user-attachments/assets/07b1f1ca-408c-4830-8fdd-623b9791c7d7
+
+
+
 ## How it works
 
 ```mermaid
